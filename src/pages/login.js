@@ -30,7 +30,7 @@ export function renderLogin(container) {
             </button>
           </form>
           <p style="text-align:center;font-size:12px;color:var(--gray-400);margin-top:32px;">
-            RaportKu © ${new Date().getFullYear()} — <a href="#" style="color:var(--primary-600);font-weight:500;">Bantuan</a>
+            RaportKu © ${new Date().getFullYear()} — <a href="https://wa.me/6285133449634?text=Assalamu%27alaikum%2C%20saya%20ingin%20meminta%20bantuan%20terkait%20aplikasi%20web%20rekap%20nilai%20smpnu" target="_blank" style="color:var(--primary-600);font-weight:500;">Bantuan</a>
           </p>
         </div>
       </div>
